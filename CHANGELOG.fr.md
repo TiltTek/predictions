@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=11d8d8b689593eab29b2059208cf5c4ca753dbe859bb487dcae0cc2e3f7d1e83 -->
+<!-- phil-dev source-sha256=71cc98e5271d1fbd6c37248d1e16796b161956db1353bae14ccd19a818787d66 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `tilttek/predictions` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `tilttek/points` 0.4, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `tilttek/points` 0.4.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.1-alpha - 2026-12-11
 
