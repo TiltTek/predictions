@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=71cc98e5271d1fbd6c37248d1e16796b161956db1353bae14ccd19a818787d66 -->
+<!-- phil-dev source-sha256=a7b077773bd024874bf497e15b4c0e2f0b2eb41fdbd8d7d7661c2c04f0d82954 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `tilttek/predictions` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-29
+
+### Ajouté
+
+- `Predictions::distribution()` et `Distribution` : combien de membres ont donné chaque réponse, seulement à partir de
+  l'échéance de la question. Avant, `Exception\DeadlineNotReached` ne dit rien des prédictions.
+- `Predictions::askNumber()`, `Pick::number()`, `Scoring::Number` et `Closeness` : des questions sur un nombre entier, qui
+  rapportent plus de points quand la prédiction est plus proche, jusqu'à aucun à la marge de la question.
+  `Predictions::resolve()` accepte un entier.
+
+### Modifié
+
+- Un magasin propre à l'application garde les nouveaux `Question::$margin` et `Pick::$number`, et un `match` sur `Scoring`
+  a un troisième cas.
 
 ## 0.1.2-alpha - 2026-12-16
 
